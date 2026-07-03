@@ -1,2 +1,3 @@
 # DemoGit
-this is my git repos
+
+this is my git repository
